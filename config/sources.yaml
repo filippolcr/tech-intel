@@ -1,0 +1,95 @@
+# Source registry. Tier 1 = check every daily run; tier 2 = weekly; tier 3 = discovery only (always verify).
+# quality: running note updated by the weekly report (signal, staleness, reliability).
+# Last reviewed: 2026-12-13
+
+frontend:
+  tier1:
+    - {name: Vue.js blog, url: https://blog.vuejs.org}
+    - {name: vuejs/core releases, url: https://github.com/vuejs/core/releases}
+    - {name: Vite blog, url: https://vite.dev/blog/}
+    - {name: VoidZero (Rolldown, Oxc, Vite+), url: https://voidzero.dev/posts}
+    - {name: Nuxt releases, url: https://github.com/nuxt/nuxt/releases}
+    - {name: Chrome release notes, url: https://developer.chrome.com/release-notes}
+    - {name: Chrome Platform Status, url: https://chromestatus.com}
+    - {name: web.dev Baseline, url: https://web.dev/baseline}
+    - {name: TC39 proposals, url: https://github.com/tc39/proposals}
+    - {name: TypeScript blog, url: https://devblogs.microsoft.com/typescript/}
+  tier2:
+    - {name: MDN blog, url: https://developer.mozilla.org/en-US/blog/}
+    - {name: WebKit blog, url: https://webkit.org/blog/}
+    - {name: W3C news, url: https://www.w3.org/news/}
+    - {name: React blog, url: https://react.dev/blog}
+    - {name: Next.js blog, url: https://nextjs.org/blog}
+    - {name: Astro blog, url: https://astro.build/blog/}
+    - {name: Playwright release notes, url: https://playwright.dev/docs/release-notes}
+    - {name: State of JS / State of CSS, url: https://stateofjs.com}
+    - {name: Evan You, url: https://x.com/youyuxi, note: discovery}
+    - {name: Rich Harris, Matt Pocock, Addy Osmani, note: blogs/newsletters}
+  tier3:
+    - {name: JavaScript Weekly, url: https://javascriptweekly.com}
+    - {name: Hacker News, url: https://news.ycombinator.com}
+    - {name: GitHub Trending, url: https://github.com/trending}
+
+architecture:
+  tier1:
+    - {name: Martin Fowler, url: https://martinfowler.com}
+    - {name: Thoughtworks Technology Radar, url: https://www.thoughtworks.com/radar, cadence: twice yearly}
+    - {name: Cloudflare blog, url: https://blog.cloudflare.com}
+  tier2:
+    - {name: InfoQ, url: https://www.infoq.com}
+    - {name: Martin Kleppmann, url: https://martin.kleppmann.com}
+    - {name: Alex Russell, url: https://infrequently.org}
+    - {name: Armin Ronacher, url: https://lucumr.pocoo.org}
+    - {name: ACM Queue, url: https://queue.acm.org}
+
+ai:
+  tier1:
+    - {name: Anthropic news, url: https://www.anthropic.com/news}
+    - {name: OpenAI news, url: https://openai.com/news/}
+    - {name: Google DeepMind blog, url: https://deepmind.google/discover/blog/}
+    - {name: Google Research blog, url: https://research.google/blog/}
+    - {name: Meta AI blog, url: https://ai.meta.com/blog/}
+    - {name: Mistral news, url: https://mistral.ai/news}
+    - {name: Hugging Face blog, url: https://huggingface.co/blog}
+    - {name: Hugging Face papers, url: https://huggingface.co/papers}
+    - {name: NVIDIA technical blog, url: https://developer.nvidia.com/blog}
+  tier2:
+    - {name: Ahead of AI (Sebastian Raschka), url: https://magazine.sebastianraschka.com}
+    - {name: The Batch (DeepLearning.AI), url: https://www.deeplearning.ai/the-batch/}
+    - {name: Chip Huyen, url: https://huyenchip.com/blog/}
+    - {name: Andrej Karpathy, url: https://karpathy.bearblog.dev}
+    - {name: Microsoft Research blog, url: https://www.microsoft.com/en-us/research/blog/}
+    - {name: arXiv cs.CL / cs.LG, url: https://arxiv.org/list/cs.CL/recent}
+  tier3:
+    - {name: AI release trackers, url: https://www.nocode.mba/ai-release-tracker, quality: "useful for discovery; one tracker was stale (no entries after 2026-10-09) on 2026-12-13"}
+    - {name: X, Reddit r/LocalLLaMA, LinkedIn}
+
+agentic:
+  tier1:
+    - {name: MCP blog, url: https://blog.modelcontextprotocol.io}
+    - {name: MCP spec changelog, url: https://modelcontextprotocol.io/specification/latest/changelog}
+    - {name: Simon Willison, url: https://simonwillison.net}
+    - {name: OpenAI Codex docs and changelog, url: https://developers.openai.com/codex}
+    - {name: Claude Code docs and changelog, url: https://docs.anthropic.com/en/docs/claude-code}
+  tier2:
+    - {name: Latent Space (swyx), url: https://www.latent.space}
+    - {name: Hamel Husain, url: https://hamel.dev}
+    - {name: Birgitta Böckeler (martinfowler.com), url: https://martinfowler.com}
+    - {name: Addy Osmani, url: https://addyosmani.com/blog/}
+  tier3:
+    - {name: coding-agent product changelogs (Grok Build, Copilot, etc.)}
+
+general:
+  tier1:
+    - {name: GitHub changelog, url: https://github.blog/changelog/}
+    - {name: Sentry blog, url: https://blog.sentry.io}
+  tier2:
+    - {name: The Pragmatic Engineer, url: https://newsletter.pragmaticengineer.com}
+    - {name: Charity Majors, url: https://charity.wtf}
+    - {name: Kent Beck, url: https://tidyfirst.substack.com}
+    - {name: HashiCorp blog (Nomad), url: https://www.hashicorp.com/blog}
+    - {name: Docker blog, url: https://www.docker.com/blog/}
+
+candidates:   # newly discovered, under evaluation
+  - {name: Grafana Labs AI blog, url: https://grafana.com/blog/, reason: "agent observability/evals models (Gavel-1, 2026-12-10)"}
+  - {name: Astral blog, url: https://astral.sh/blog, reason: "Python tooling for the Django side (ty, uv, ruff)"}

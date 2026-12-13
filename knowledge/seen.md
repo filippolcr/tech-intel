@@ -1,0 +1,18 @@
+# Seen items (deduplication log)
+
+Append one line per reported item: `YYYY-MM-DD (reported) · YYYY-MM-DD (published) · title · primary URL`.
+Do not re-report unless there is a meaningful update; then note "update:" and what changed.
+
+2026-12-13 · 2026-11 · Thoughtworks Technology Radar Vol. 35 · https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf
+2026-12-13 · 2026-12-11 · GPT-6.3 Astra and Persistent mode · https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732
+2026-12-13 · 2026-12-04 · Qwen4-35B-A3B · https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-13 · 2026-12-10 · Grafana Gavel-1 agent judge models · https://grafana.com/blog/introducing-gavel-1/
+2026-12-13 · 2026-12-10 · Anthropic risk report updates · https://www.anthropic.com/news/risk-report-updates
+2026-12-13 · 2026-12-01 · Cursor renamed Grok Build · https://thenewstack.io/spacex-cursor-grok-build/
+2026-12-13 · 2026-12-01 · Next.js security release scheduled 2026-12-15 · https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026
+2026-12-13 · 2026-11-26 · Vite 8.4 · https://vite.dev/blog/announcing-vite8-4
+2026-12-13 · 2026-12-01 · ty 1.0 (Astral Python type checker) · https://simonwillison.net/2026/Dec/1/ty/
+2026-12-13 · 2026-05-15 · WebMCP origin trial (status check) · https://groups.google.com/a/chromium.org/g/Blink-dev/c/gmYffo5WOE8
+2026-12-13 · 2026-07-28 · MCP spec 2026-07-28 · https://modelcontextprotocol.io/specification/latest/changelog
+2026-12-13 · 2026-12-10 · Claude Duet out of research preview · https://claude.com/resources/articles/claude-duet-waitlist-lifted
+2026-12-13 · 2026-12-07 · Simon Willison, LLM UI Smells · https://simonwillison.net/2026/dec/

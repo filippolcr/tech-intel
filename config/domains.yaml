@@ -1,0 +1,38 @@
+# Research attention allocation. Weights are targets for a week, not per briefing.
+domains:
+  frontend:
+    weight: 25
+    topics: [JavaScript, TypeScript, Vue, React, Angular, Svelte, Solid, emerging frameworks,
+             Nuxt, Next.js, Astro, meta-frameworks, Vite, Rolldown, Webpack, build tools,
+             browser APIs, web standards, CSS, Web Components, state management, accessibility,
+             web performance, Core Web Vitals, frontend testing, design systems, design tokens,
+             package distribution, monorepos, frontend tooling]
+    priority_rule: fundamental web-platform changes over minor library releases
+  architecture:
+    weight: 25
+    topics: [CSR, SSR, SSG, prerendering, hydration, partial hydration, islands, streaming,
+             resumability, SPA vs MPA, micro-frontends, modular frontends, BFF,
+             frontend/backend separation, authn/authz architectures, API design, edge computing,
+             distributed systems, modular monoliths, microservices, deployment architectures,
+             legacy modernisation, architectural decision-making]
+    priority_rule: incremental adoption in large established applications
+  ai:
+    weight: 25
+    topics: [LLMs, reasoning models, multimodal, open-weight vs proprietary, transformers,
+             training and inference, context windows, prompt engineering, context engineering,
+             embeddings, vector databases, RAG, GraphRAG, fine-tuning, AI system design, evals,
+             AI security, local models, inference infrastructure, AI app architecture,
+             cost/latency optimisation]
+    priority_rule: explain both conceptually and from an engineering perspective
+  agentic:
+    weight: 15
+    topics: [coding agents, harness engineering, multi-agent, orchestration, MCP, agent skills,
+             tool calling, agent memory, AI code review, AI testing, automated delivery,
+             spec-driven development, agentic CI/CD, human-in-the-loop, AI-native development,
+             context management, agent observability and evals]
+    priority_rule: separate experimental demos from repeatable production workflows
+  general:
+    weight: 10
+    topics: [backend, databases, networking, cloud, containers and orchestration, security,
+             observability, developer experience, engineering productivity, open source,
+             engineering leadership, practices, industry trends]

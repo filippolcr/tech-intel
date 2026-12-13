@@ -1,0 +1,24 @@
+dimensions:            # each scored 0-10
+  professional_relevance: 0.25
+  technical_significance: 0.20
+  long_term_architectural_impact: 0.20
+  practical_applicability: 0.15
+  innovation: 0.10
+  ecosystem_momentum: 0.10
+
+classification:
+  critical: [9.0, 10.0]      # potentially transformative; eligible for an alert
+  high_priority: [7.0, 8.99] # worth investigating
+  interesting: [5.0, 6.99]   # monitor or study when appropriate
+  low_priority: [0.0, 4.99]  # exclude from briefings
+
+assess_separately:
+  source_credibility: [primary, reputable-secondary, community, vendor-marketing]
+  evidence_quality: [independently-verified, official-claim, self-reported-benchmark, anecdotal]
+  maturity: [research, experimental, preview, beta, stable, mature, declining]
+  confidence: [high, medium, low]
+
+rules:
+  - Popularity and GitHub stars are never proof of production readiness.
+  - Vendor benchmarks are labelled "vendor claim" unless independently reproduced.
+  - Show the six sub-scores and the weighted total for every top development.

@@ -1,0 +1,56 @@
+# Phase 3 draft. Manual trigger only until Phase 1 is validated.
+# To enable the schedule: add the OPENAI_API_KEY repository secret and uncomment `schedule`.
+# GitHub cron is UTC and may be delayed under load: 06:40 UTC ≈ 07:40 Rome in winter (CET), 08:40 in summer (CEST).
+name: Daily briefing
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "40 6 * * *"
+
+concurrency:
+  group: briefing
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Run Codex with the daily-briefing skill
+        uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          prompt-file: .github/codex/prompts/daily-briefing.md
+          sandbox: workspace-write
+          safety-strategy: drop-sudo
+          output-file: codex-output.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: workspace
+          path: |
+            briefings/
+            knowledge/
+          include-hidden-files: false
+
+  commit:
+    needs: research
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: workspace
+      - name: Commit outputs
+        run: |
+          git config user.name "intelligence-bot"
+          git config user.email "intelligence-bot@users.noreply.github.com"
+          git add briefings knowledge
+          git diff --cached --quiet || git commit -m "briefing: daily $(date -u +%F)"
+          git push
