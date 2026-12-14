@@ -16,3 +16,7 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-13 · 2026-07-28 · MCP spec 2026-07-28 · https://modelcontextprotocol.io/specification/latest/changelog
 2026-12-13 · 2026-12-10 · Claude Duet out of research preview · https://claude.com/resources/articles/claude-duet-waitlist-lifted
 2026-12-13 · 2026-12-07 · Simon Willison, LLM UI Smells · https://simonwillison.net/2026/dec/
+2026-12-14 · 2026-12-10 · orjson unpatched critical vulnerabilities · https://www.openwall.com/lists/oss-security/2026/12/11/1
+2026-12-14 · 2026-11-23 · Nuxt 4.7 (WebMCP, Nitro v3 opt-in, Rsbuild, runtime config validation) · https://nuxt.com/raw/blog/v4-7.md
+2026-12-14 · 2026-12-11 · Cloudflare Clef 2 decision model · https://developers.cloudflare.com/changelog/product/workers-ai/
+2026-12-14 · 2026-12-13 · shot-scraper video · https://simonwillison.net/2026/dec/?page=2
