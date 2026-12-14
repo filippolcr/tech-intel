@@ -1,6 +1,6 @@
 # Source registry. Tier 1 = check every daily run; tier 2 = weekly; tier 3 = discovery only (always verify).
 # quality: running note updated by the weekly report (signal, staleness, reliability).
-# Last reviewed: 2026-12-13
+# Last reviewed: 2026-12-14
 
 frontend:
   tier1:
@@ -9,6 +9,7 @@ frontend:
     - {name: Vite blog, url: https://vite.dev/blog/}
     - {name: VoidZero (Rolldown, Oxc, Vite+), url: https://voidzero.dev/posts}
     - {name: Nuxt releases, url: https://github.com/nuxt/nuxt/releases}
+    - {name: Nuxt blog, url: https://nuxt.com/blog, note: "added 2026-12-14 after missing 4.7"}
     - {name: Chrome release notes, url: https://developer.chrome.com/release-notes}
     - {name: Chrome Platform Status, url: https://chromestatus.com}
     - {name: web.dev Baseline, url: https://web.dev/baseline}
@@ -81,6 +82,7 @@ agentic:
 
 general:
   tier1:
+    - {name: oss-security mailing list, url: https://www.openwall.com/lists/oss-security/, note: "added 2026-12-14 (orjson)"}
     - {name: GitHub changelog, url: https://github.blog/changelog/}
     - {name: Sentry blog, url: https://blog.sentry.io}
   tier2:
