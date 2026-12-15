@@ -20,3 +20,7 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-14 · 2026-11-23 · Nuxt 4.7 (WebMCP, Nitro v3 opt-in, Rsbuild, runtime config validation) · https://nuxt.com/raw/blog/v4-7.md
 2026-12-14 · 2026-12-11 · Cloudflare Clef 2 decision model · https://developers.cloudflare.com/changelog/product/workers-ai/
 2026-12-14 · 2026-12-13 · shot-scraper video · https://simonwillison.net/2026/dec/?page=2
+2026-12-15 · 2026-12-14 · Microsoft Freehand minimal agent harness · https://thenewstack.io/microsoft-freehand-agent-harness/
+2026-12-15 · 2026-12-12 · Sarah Drasner, Recalculating how we use WebAssembly · https://sarah.dev/blog/recalculating-how-we-use-webassembly/
+2026-12-15 · 2026-12-02 · Next.js 16.5 (Go route handlers) · https://nextjs.org/blog/next-16-5.md
+2026-12-15 · 2026-12-14 · sqlite-utils 4.4 · https://github.com/simonw/sqlite-utils/releases/tag/4.4
