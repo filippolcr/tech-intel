@@ -24,3 +24,7 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-15 · 2026-12-12 · Sarah Drasner, Recalculating how we use WebAssembly · https://sarah.dev/blog/recalculating-how-we-use-webassembly/
 2026-12-15 · 2026-12-02 · Next.js 16.5 (Go route handlers) · https://nextjs.org/blog/next-16-5.md
 2026-12-15 · 2026-12-14 · sqlite-utils 4.4 · https://github.com/simonw/sqlite-utils/releases/tag/4.4
+2026-12-16 · 2026-12-09 · HashiCorp CI compromise and HCP Terraform breach (HCSEC-2026-64) · https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/
+2026-12-16 · 2026-12-15 · Next.js December 2026 security release · https://nextjs.org/blog/december-2026-security-release
+2026-12-16 · 2026-12-15 · DeepSeek-V4.1-Flash-1214 · https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+2026-12-16 · 2026-12-15 · OpenAI Skydive · https://openai.com/index/meet-skydive/

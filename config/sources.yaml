@@ -82,6 +82,7 @@ agentic:
 
 general:
   tier1:
+    - {name: HashiCorp security bulletins, url: https://discuss.hashicorp.com/c/security, note: "added 2026-12-16 (Nomad vendor; HCSEC-2026-64 missed)"}
     - {name: oss-security mailing list, url: https://www.openwall.com/lists/oss-security/, note: "added 2026-12-14 (orjson)"}
     - {name: GitHub changelog, url: https://github.blog/changelog/}
     - {name: Sentry blog, url: https://blog.sentry.io}

@@ -19,3 +19,8 @@ Each trend: statement · evidence · status (forming / established / fading) · 
 7. **Harness engineering is a discipline.** Radar Vol. 35 theme 1; skills/progressive disclosure in Adopt; agent sandboxing in Adopt. *Established.* 2026-12-13.
 8. **Review capacity is the new bottleneck.** Radar Vol. 35 theme 3 (parallel and overnight agents); GPT-6.3 Astra "Persistent mode" runs > 1 day (2026-12-11). Implication for delivery management: plan for review throughput, not generation throughput. *Established.* 2026-12-13.
 9. **Coding-tool market consolidation and vendor risk.** Cursor renamed Grok Build after SpaceX acquisition; OpenAI model access unclear after 2026-11-25 (The New Stack, 2026-12-01). Implication: keep workflows portable (AGENTS.md, Agent Skills, MCP). *Forming.* 2026-12-13.
+
+## Security and supply chain
+
+10. **Toolchain and infrastructure vendors are supply-chain targets.** HashiCorp CI credential theft and HCP Terraform breach (5–11 Dec 2026); orjson unpatched native-code flaws (10 Dec). Implication: pin versions, verify signatures, and pause auto-upgrades during vendor incidents. *Established.* First noted 2026-12-16.
+11. **Frameworks retreating from "edge as auth boundary".** Next.js reclassified middleware bypasses as bugs (15 Dec 2026). *Forming.* 2026-12-16.
