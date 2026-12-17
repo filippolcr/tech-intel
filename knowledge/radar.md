@@ -1,6 +1,6 @@
 # Personal Technology Radar
 
-Edition 1 · 2026-12-13 · 22 entries. All entries: first discovered 2026-12-13, last evaluated 2026-12-13, previous ring "new".
+Edition 1 · 2026-12-13 · 23 entries (updated 2026-12-17). All entries: first discovered 2026-12-13, last evaluated 2026-12-13, previous ring "new".
 Rings: **Adopt** proven value in the right production context · **Trial** worth a controlled pilot · **Assess** investigate, evidence still thin · **Hold** avoid for new work or unsuitable now.
 
 ## Adopt
@@ -35,6 +35,7 @@ Rings: **Adopt** proven value in the right production context · **Trial** worth
 | Long-running agent modes (GPT-6.3 Astra Persistent mode) | AI / agents | Launched 2026-12-11 | Multi-hour autonomous tasks change scoping and review | Try on one well-specified migration with an acceptance test | [OpenAI](https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732) | — |
 | Vite+ | Frontend toolchain | Beta (Aug 2026, per InfoQ; not verified in depth) | Unified lint/test/build could simplify setup | Watch for 1.0 | [InfoQ](https://infoq.com/news/2026/08/vite-plus-beta) | — |
 | Agent Client Protocol (ACP) | Agentic | Assess in Radar Vol. 35 | Decouples editors from agents, reduces lock-in | Monitor adoption | Radar Vol. 35 | — |
+| Decision models for agent control flow (Gemini Decision 2, Clef 2, Gavel-1, Nemotron 3.5 Decision) | AI / agentic | Multiple vendor releases 10–16 Dec 2026; claims unverified | Cheap, fast routing, guardrails and pass/fail gates for AI features | Add a decision-model judge to experiment #6 | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/), [Gavel-1](https://grafana.com/blog/introducing-gavel-1/) | — |
 
 ## Hold
 
@@ -54,3 +55,4 @@ TypeScript 7 · WebMCP · Nuxt 5 · spec-driven development · LLM evals · agen
 | Date | Technology | Previous | New | Reason | Evidence |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-13 | All 22 entries | — | initial | Edition 1 | See entries |
+| 2026-12-17 | Decision models for agent control flow | — (new) | Assess | Four vendor releases in a week; becoming a standard agent-architecture component | Briefing 2026-12-17 |
