@@ -28,3 +28,8 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-16 · 2026-12-15 · Next.js December 2026 security release · https://nextjs.org/blog/december-2026-security-release
 2026-12-16 · 2026-12-15 · DeepSeek-V4.1-Flash-1214 · https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
 2026-12-16 · 2026-12-15 · OpenAI Skydive · https://openai.com/index/meet-skydive/
+2026-12-17 · 2026-12-15 · Anthropic, Scaling agents (43k agents) · https://www.anthropic.com/institute/scaling-agents
+2026-12-17 · 2026-12-15 · Gemini Decision 2 · https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+2026-12-17 · 2026-12-16 · Nemotron 3.5 Decision (secondary) · https://www.artificialintelligence-news.com/news/nvidia-launches-nemotron-3-5-decision-model-for-agents/
+2026-12-17 · 2026-12-15 · Chrome 159 stable security update · https://chromereleases.googleblog.com/2026/12/
+2026-12-17 · 2026-12-16 · Claude Code voice conversations beta · https://claude.com/changelog/voice-conversations-in-claude-code
