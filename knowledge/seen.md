@@ -33,3 +33,10 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-17 · 2026-12-16 · Nemotron 3.5 Decision (secondary) · https://www.artificialintelligence-news.com/news/nvidia-launches-nemotron-3-5-decision-model-for-agents/
 2026-12-17 · 2026-12-15 · Chrome 159 stable security update · https://chromereleases.googleblog.com/2026/12/
 2026-12-17 · 2026-12-16 · Claude Code voice conversations beta · https://claude.com/changelog/voice-conversations-in-claude-code
+2026-12-18 · 2026-12 · State of JavaScript 2026 results · https://2026.stateofjs.com/en-US/libraries/build-tools/
+2026-12-18 · 2026-12-14 · Safari 27.3 (Temporal, CSS @function/if()) · https://webkit.org/blog/18661/webkit-features-for-safari-27-3/
+2026-12-18 · 2026-12-17 · Gemini Titanium · https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+2026-12-18 · 2026-12 · Rolldown 1.5 · https://github.com/rolldown/rolldown/releases/tag/v1.5.0
+2026-12-18 · 2026-12 · Astro 7.5 · https://astro.build/blog/astro-750/
+2026-12-18 · 2026-12 · pnpm 13 alpha · https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0
+2026-12-18 · 2026-12-17 · Anthropic Rust SDK beta · https://github.com/anthropics/anthropic-sdk-rust
