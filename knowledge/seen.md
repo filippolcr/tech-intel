@@ -40,3 +40,7 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-18 · 2026-12 · Astro 7.5 · https://astro.build/blog/astro-750/
 2026-12-18 · 2026-12 · pnpm 13 alpha · https://github.com/pnpm/pnpm/releases/tag/v13.0.0-alpha.0
 2026-12-18 · 2026-12-17 · Anthropic Rust SDK beta · https://github.com/anthropics/anthropic-sdk-rust
+2026-12-19 · 2026-12-17 · Mistral 5 Nano and Flash (preview) · https://mistral.ai/news/mistral-5/
+2026-12-19 · 2026-12-16 · AlphaProof Code: verifying Signal machine code · https://arxiv.org/abs/2612.26424
+2026-12-19 · 2026-12-17 · Discord tiered load shedding · https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong
+2026-12-19 · 2026-12-18 · NVIDIA Nemotron 3.5 Decision routing tutorial · https://huggingface.co/blog/nvidia/nemotron-decide-handoff
