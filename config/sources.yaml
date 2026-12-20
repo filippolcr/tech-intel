@@ -9,7 +9,7 @@ frontend:
     - {name: Vite blog, url: https://vite.dev/blog/}
     - {name: VoidZero (Rolldown, Oxc, Vite+), url: https://voidzero.dev/posts}
     - {name: Nuxt releases, url: https://github.com/nuxt/nuxt/releases}
-    - {name: Nuxt blog, url: https://nuxt.com/blog, note: "added 2026-12-14 after missing 4.7"}
+    - {name: Nuxt blog, url: https://nuxt.com/blog, note: "added 2026-12-14 after missing 4.7", quality: "W51: missed 4.7 for 3 weeks before being added"}
     - {name: Chrome release notes, url: https://developer.chrome.com/release-notes}
     - {name: Chrome Platform Status, url: https://chromestatus.com}
     - {name: web.dev Baseline, url: https://web.dev/baseline}
@@ -17,13 +17,13 @@ frontend:
     - {name: TypeScript blog, url: https://devblogs.microsoft.com/typescript/}
   tier2:
     - {name: MDN blog, url: https://developer.mozilla.org/en-US/blog/}
-    - {name: WebKit blog, url: https://webkit.org/blog/}
+    - {name: WebKit blog, url: https://webkit.org/blog/, quality: "W51: high signal (Safari 27.3, Temporal)"}
     - {name: W3C news, url: https://www.w3.org/news/}
     - {name: React blog, url: https://react.dev/blog}
-    - {name: Next.js blog, url: https://nextjs.org/blog}
+    - {name: Next.js blog, url: https://nextjs.org/blog, quality: "W51: high signal (Dec security release)"}
     - {name: Astro blog, url: https://astro.build/blog/}
     - {name: Playwright release notes, url: https://playwright.dev/docs/release-notes}
-    - {name: State of JS / State of CSS, url: https://stateofjs.com}
+    - {name: State of JS / State of CSS, url: https://stateofjs.com, quality: "W51: useful survey evidence; self-selected, chart values hard to extract"}
     - {name: Evan You, url: https://x.com/youyuxi, note: discovery}
     - {name: Rich Harris, Matt Pocock, Addy Osmani, note: blogs/newsletters}
   tier3:
@@ -33,11 +33,11 @@ frontend:
 
 architecture:
   tier1:
-    - {name: Martin Fowler, url: https://martinfowler.com}
+    - {name: Martin Fowler, url: https://martinfowler.com, quality: "W51: low signal this week (2 short pieces)"}
     - {name: Thoughtworks Technology Radar, url: https://www.thoughtworks.com/radar, cadence: twice yearly}
     - {name: Cloudflare blog, url: https://blog.cloudflare.com}
   tier2:
-    - {name: InfoQ, url: https://www.infoq.com}
+    - {name: InfoQ, url: https://www.infoq.com, quality: "W51: direct fetch returned a stale Oct 2026 copy; use search instead"}
     - {name: Martin Kleppmann, url: https://martin.kleppmann.com}
     - {name: Alex Russell, url: https://infrequently.org}
     - {name: Armin Ronacher, url: https://lucumr.pocoo.org}
@@ -60,7 +60,7 @@ ai:
     - {name: Chip Huyen, url: https://huyenchip.com/blog/}
     - {name: Andrej Karpathy, url: https://karpathy.bearblog.dev}
     - {name: Microsoft Research blog, url: https://www.microsoft.com/en-us/research/blog/}
-    - {name: arXiv cs.CL / cs.LG, url: https://arxiv.org/list/cs.CL/recent}
+    - {name: arXiv cs.CL / cs.LG, url: https://arxiv.org/list/cs.CL/recent, quality: "W51: 3 relevant agent papers via HF Daily Papers; abstracts only"}
   tier3:
     - {name: AI release trackers, url: https://www.nocode.mba/ai-release-tracker, quality: "useful for discovery; one tracker was stale (no entries after 2026-10-09) on 2026-12-13"}
     - {name: X, Reddit r/LocalLLaMA, LinkedIn}
@@ -85,12 +85,12 @@ general:
     - {name: Django weblog (security releases), url: https://www.djangoproject.com/weblog/, note: "added 2026-12-20"}
     - {name: Node.js vulnerability blog, url: https://nodejs.org/en/blog/vulnerability, note: "added 2026-12-20"}
     - {name: Python security advisories (PSF, Pillow, Pydantic), url: https://discuss.python.org/c/security/, note: "added 2026-12-20"}
-    - {name: HashiCorp security bulletins, url: https://discuss.hashicorp.com/c/security, note: "added 2026-12-16 (Nomad vendor; HCSEC-2026-64 missed)"}
-    - {name: oss-security mailing list, url: https://www.openwall.com/lists/oss-security/, note: "added 2026-12-14 (orjson)"}
+    - {name: HashiCorp security bulletins, url: https://discuss.hashicorp.com/c/security, note: "added 2026-12-16 (Nomad vendor; HCSEC-2026-64 missed)", quality: "W51: high relevance; bulletin itself not yet opened directly"}
+    - {name: oss-security mailing list, url: https://www.openwall.com/lists/oss-security/, note: "added 2026-12-14 (orjson)", quality: "W51: high signal (orjson); primary"}
     - {name: GitHub changelog, url: https://github.blog/changelog/}
     - {name: Sentry blog, url: https://blog.sentry.io}
   tier2:
-    - {name: The Pragmatic Engineer, url: https://newsletter.pragmaticengineer.com}
+    - {name: The Pragmatic Engineer, url: https://newsletter.pragmaticengineer.com, quality: "W51: page needs JavaScript, unreadable via fetch; use search"}
     - {name: Charity Majors, url: https://charity.wtf}
     - {name: Kent Beck, url: https://tidyfirst.substack.com}
     - {name: HashiCorp blog (Nomad), url: https://www.hashicorp.com/blog}
@@ -99,3 +99,6 @@ general:
 candidates:   # newly discovered, under evaluation
   - {name: Grafana Labs AI blog, url: https://grafana.com/blog/, reason: "agent observability/evals models (Gavel-1, 2026-12-10)"}
   - {name: Astral blog, url: https://astral.sh/blog, reason: "Python tooling for the Django side (ty, uv, ruff)"}
+# W51 system review: unreliable aggregator noted
+unreliable:
+  - {name: juejin.cn aggregator posts, note: "2026-12-20: claimed Vue 3.6 stable with no primary source; versionlog still shows pre-release. Never report release claims from here without the project's own release page."}

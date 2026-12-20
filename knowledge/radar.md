@@ -1,6 +1,6 @@
 # Personal Technology Radar
 
-Edition 1 · 2026-12-13 · 23 entries (updated 2026-12-17). All entries: first discovered 2026-12-13, last evaluated 2026-12-13, previous ring "new".
+Edition 1 · 2026-12-13 · 25 entries (updated 2026-12-20). All entries: first discovered 2026-12-13, last evaluated 2026-12-13, previous ring "new".
 Rings: **Adopt** proven value in the right production context · **Trial** worth a controlled pilot · **Assess** investigate, evidence still thin · **Hold** avoid for new work or unsuitable now.
 
 ## Adopt
@@ -13,6 +13,7 @@ Rings: **Adopt** proven value in the right production context · **Trial** worth
 | Agent sandboxing | Agentic | Adopt in Thoughtworks Radar Vol. 35 | Precondition for agents running commands on team repos | Require sandboxed execution for team agent workflows | [Radar Vol. 35](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf) | — |
 | Progressive context disclosure (agent skills) | Agentic | Adopt in Radar Vol. 35 | Keeps agent context small; maps to team conventions | Package conventions as on-demand skills, not one giant instruction file | Radar Vol. 35 | — |
 | Mutation testing | Testing | Adopt in Radar Vol. 35 | Measures whether AI-written tests catch bugs | Run on one critical module | Radar Vol. 35 | — |
+| Authorization in the data-access layer (not edge or middleware) | Architecture / security | Established practice; restated by Next.js Dec 2026 security release | Nginx/Cloudflare rules in front of Django are not an auth boundary; parsing mismatches become bypasses | Keep authorization in DRF permissions / a data-access layer; edge rules only for coarse filtering. Added 2026-12-20 | [Next.js Dec 2026 security release](https://nextjs.org/blog/december-2026-security-release) | — |
 
 ## Trial
 
@@ -24,6 +25,7 @@ Rings: **Adopt** proven value in the right production context · **Trial** worth
 | Small open-weight models (e.g. Qwen4-35B-A3B) | AI | Released 2026-12-04, Apache 2.0 | Private local inference for internal tooling | Compare with a frontier model on one task | [Raschka](https://sebastianraschka.com/blog/2026/good-morning-qwen4.html) | [small-open-weight-models](technologies/small-open-weight-models.md) |
 | LLM evals (e.g. Promptfoo) | AI engineering | Trial in Radar Vol. 35 | AI features need regression tests | Add an eval suite before any AI feature ships | Radar Vol. 35 | — |
 | Unattended overnight agentic builds | Agentic | Trial in Radar Vol. 35 | Moves the bottleneck to review capacity | Try on dependency upgrades with mandatory review | Radar Vol. 35 | — |
+| Temporal API | Web platform | In all major browsers since Safari 27.3 (Dec 2026); TC39 Stage 4 Mar 2026 | Replaces `Date` and date libraries; fewer timezone bugs | Introduce behind a shared date utility with a polyfill for older targets. Added 2026-12-20 | [Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/), [JS Weekly #815](https://javascriptweekly.com/issues/815) | — |
 
 ## Assess
 
@@ -56,3 +58,5 @@ TypeScript 7 · WebMCP · Nuxt 5 · spec-driven development · LLM evals · agen
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-13 | All 22 entries | — | initial | Edition 1 | See entries |
 | 2026-12-17 | Decision models for agent control flow | — (new) | Assess | Four vendor releases in a week; becoming a standard agent-architecture component | Briefing 2026-12-17 |
+| 2026-12-20 | Temporal API | — (new) | Trial | Shipped in all major browsers (Safari 27.3) | Weekly 2026-W51 |
+| 2026-12-20 | Authorization in the data-access layer | — (new) | Adopt | Established practice, restated by Next.js reclassifying middleware bypasses | Weekly 2026-W51 |

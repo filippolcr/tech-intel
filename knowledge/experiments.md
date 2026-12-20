@@ -10,6 +10,7 @@ Each experiment is 1–3 hours and tests one hypothesis tied to a radar entry. S
 | 4 | Type-check a real repo with TypeScript 7 | CI type-check drops several-fold without breaking vue-tsc | TS 7, vue-tsc | Wall-clock comparison; incompatibility list | TypeScript 7 | proposed |
 | 5 | Spec-first feature with a coding agent | A written spec reduces review rework | OpenSpec or Markdown spec, Codex | Review comments and rework vs a similar past feature | Spec-driven development | proposed |
 | 6 | Local vs frontier model on PR summaries | A small local model is good enough | Qwen4-35B-A3B via llama.cpp, Promptfoo | Pass rate on 20 graded PRs, cost, latency | Small open-weight models, LLM evals | proposed |
+| 7 | Claim-versus-source checker for one daily briefing (weekly 2026-W51) | A decision model agrees with hand labels on ≥85% of 30 claim/source pairs, <300 ms each, <$0.05 total | Clef 2 on Workers AI or Gemini Decision 2; script; Promptfoo or CSV | Agreement rate, recall on 5 altered claims, latency, cost | Decision models for agent control flow, LLM evals | proposed |
 
 ## Results
 
