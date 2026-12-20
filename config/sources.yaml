@@ -82,6 +82,9 @@ agentic:
 
 general:
   tier1:
+    - {name: Django weblog (security releases), url: https://www.djangoproject.com/weblog/, note: "added 2026-12-20"}
+    - {name: Node.js vulnerability blog, url: https://nodejs.org/en/blog/vulnerability, note: "added 2026-12-20"}
+    - {name: Python security advisories (PSF, Pillow, Pydantic), url: https://discuss.python.org/c/security/, note: "added 2026-12-20"}
     - {name: HashiCorp security bulletins, url: https://discuss.hashicorp.com/c/security, note: "added 2026-12-16 (Nomad vendor; HCSEC-2026-64 missed)"}
     - {name: oss-security mailing list, url: https://www.openwall.com/lists/oss-security/, note: "added 2026-12-14 (orjson)"}
     - {name: GitHub changelog, url: https://github.blog/changelog/}

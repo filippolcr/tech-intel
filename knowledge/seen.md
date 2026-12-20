@@ -44,3 +44,8 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-19 · 2026-12-16 · AlphaProof Code: verifying Signal machine code · https://arxiv.org/abs/2612.26424
 2026-12-19 · 2026-12-17 · Discord tiered load shedding · https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong
 2026-12-19 · 2026-12-18 · NVIDIA Nemotron 3.5 Decision routing tutorial · https://huggingface.co/blog/nvidia/nemotron-decide-handoff
+2026-12-20 · 2026-12-17 · Node.js 26 JSON.parse critical (CVE-2026-143945) · https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability
+2026-12-20 · 2026-11-03 · Django 6.1.3/6.0.10/5.2.19 security releases · https://www.djangoproject.com/weblog/2026/nov/03/security-releases/
+2026-12-20 · 2026-11 · Pillow 13.0.0 OpenJPEG heap overflow · https://github.com/python-pillow/Pillow/security/advisories/GHSA-78g4-xqwv-q3g8
+2026-12-20 · 2026-10-30 · Pydantic V1 end of life · https://pydantic.dev/articles/pydantic-validation-next-steps
+2026-12-20 · 2026-11-24 · PEP 824 None-coalescing accepted · https://discuss.python.org/t/pep-824-none-coalescing-operators/109161/93
