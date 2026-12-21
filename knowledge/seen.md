@@ -49,3 +49,7 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-20 · 2026-11 · Pillow 13.0.0 OpenJPEG heap overflow · https://github.com/python-pillow/Pillow/security/advisories/GHSA-78g4-xqwv-q3g8
 2026-12-20 · 2026-10-30 · Pydantic V1 end of life · https://pydantic.dev/articles/pydantic-validation-next-steps
 2026-12-20 · 2026-11-24 · PEP 824 None-coalescing accepted · https://discuss.python.org/t/pep-824-none-coalescing-operators/109161/93
+2026-12-21 · 2026-11-18/2026-12-09 · nginx 1.30.7–1.30.9 / 1.31.9–1.31.11 security releases (HTTP/2 CVE-2026-123633, CVE-2026-123007) · https://nginx.org/en/security_advisories.html
+2026-12-21 · 2026-12-18 · OpenAI, Staying in the loop (human oversight of Codex decisions) · https://openai.com/index/human-oversight-of-ai-research
+2026-12-21 · 2026-12-18 · Meta Muse Glimmer 1.5 (30B, Apache 2.0) · https://research.meta.ai/blog/muse-glimmer-1-5
+2026-12-21 · 2026-12-18 · Anthropic, Expanding our safeguards on AI research · https://www.anthropic.com/news/expanding-safeguards-ai-research
