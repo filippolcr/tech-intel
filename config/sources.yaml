@@ -88,7 +88,7 @@ general:
     - {name: HashiCorp security bulletins, url: https://discuss.hashicorp.com/c/security, note: "added 2026-12-16 (Nomad vendor; HCSEC-2026-64 missed)", quality: "W51: high relevance; bulletin itself not yet opened directly"}
     - {name: nginx news and security advisories, url: https://nginx.org/en/security_advisories.html, note: "added 2026-12-21 after missing three security releases (18 Nov-9 Dec)"}
     - {name: oss-security mailing list, url: https://www.openwall.com/lists/oss-security/, note: "added 2026-12-14 (orjson)", quality: "W51: high signal (orjson); primary"}
-    - {name: GitHub changelog, url: https://github.blog/changelog/}
+    - {name: GitHub changelog, url: https://github.blog/changelog/, quality: "2026-12-22: fetch returned a stale 1 Dec copy; try the monthly archive URL"}
     - {name: Sentry blog, url: https://blog.sentry.io}
   tier2:
     - {name: The Pragmatic Engineer, url: https://newsletter.pragmaticengineer.com, quality: "W51: page needs JavaScript, unreadable via fetch; use search"}

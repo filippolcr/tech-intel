@@ -53,3 +53,8 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-21 · 2026-12-18 · OpenAI, Staying in the loop (human oversight of Codex decisions) · https://openai.com/index/human-oversight-of-ai-research
 2026-12-21 · 2026-12-18 · Meta Muse Glimmer 1.5 (30B, Apache 2.0) · https://research.meta.ai/blog/muse-glimmer-1-5
 2026-12-21 · 2026-12-18 · Anthropic, Expanding our safeguards on AI research · https://www.anthropic.com/news/expanding-safeguards-ai-research
+2026-12-22 · 2026-12-21 · Cloudflare global rate limiting (early access) · https://blog.cloudflare.com/global-rate-limiting/
+2026-12-22 · 2026-12-21 · OpenAI GPT-6.2 Cyber (Daybreak) · https://openai.com/index/introducing-gpt-6-2-cyber/
+2026-12-22 · 2026-12-21 · OpenAI Voyager and GPT-Ada · https://openai.com/index/voyager/
+2026-12-22 · 2026-10-30 · Claude Code extension backdoor on Cursor marketplace (2.1.312/313) · https://phorion.io/blog/offical-claude-code-vsx-compromise/
+2026-12-22 · 2026-12-20 · datasette-lite Web Component · https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
