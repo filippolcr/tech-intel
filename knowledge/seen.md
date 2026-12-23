@@ -58,3 +58,6 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-22 · 2026-12-21 · OpenAI Voyager and GPT-Ada · https://openai.com/index/voyager/
 2026-12-22 · 2026-10-30 · Claude Code extension backdoor on Cursor marketplace (2.1.312/313) · https://phorion.io/blog/offical-claude-code-vsx-compromise/
 2026-12-22 · 2026-12-20 · datasette-lite Web Component · https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
+2026-12-23 · 2026-12-21 · Claude Opus 5.6 and Sonnet 5.6 (thinking always on) · https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+2026-12-23 · 2026-12-21 · Anthropic, Piloting a speed limit (14-day waiting period) · https://www.anthropic.com/news/piloting-a-speed-limit
+2026-12-23 · 2026-12-22 · OpenSSL 3 low-severity fixes merged · https://www.openwall.com/lists/oss-security/2026/12/22/22

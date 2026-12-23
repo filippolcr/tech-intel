@@ -45,7 +45,7 @@ architecture:
 
 ai:
   tier1:
-    - {name: Anthropic news, url: https://www.anthropic.com/news}
+    - {name: Anthropic news, url: https://www.anthropic.com/news, quality: "2026-12-23: skipped in the 22 Dec run, Claude 5.6 missed by a day; check every run"}
     - {name: OpenAI news, url: https://openai.com/news/}
     - {name: Google DeepMind blog, url: https://deepmind.google/discover/blog/}
     - {name: Google Research blog, url: https://research.google/blog/}
