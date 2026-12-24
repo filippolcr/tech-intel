@@ -61,3 +61,6 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-23 · 2026-12-21 · Claude Opus 5.6 and Sonnet 5.6 (thinking always on) · https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
 2026-12-23 · 2026-12-21 · Anthropic, Piloting a speed limit (14-day waiting period) · https://www.anthropic.com/news/piloting-a-speed-limit
 2026-12-23 · 2026-12-22 · OpenSSL 3 low-severity fixes merged · https://www.openwall.com/lists/oss-security/2026/12/22/22
+2026-12-24 · 2026-12-16 · Dirty Wrap Linux kTLS LPE (CVE-2026-145930) · https://openwall.com/lists/oss-security/2026/12/16/3
+2026-12-24 · 2026-12-22 · Cloudflare Autonomous WAF (closed beta) · https://blog.cloudflare.com/autonomous-waf/
+2026-12-24 · 2026-12-23 · Boris Cherny, software singularity (quote) · https://simonwillison.net/2026/Dec/23/boris-cherny/
