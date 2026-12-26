@@ -65,3 +65,4 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-24 · 2026-12-22 · Cloudflare Autonomous WAF (closed beta) · https://blog.cloudflare.com/autonomous-waf/
 2026-12-24 · 2026-12-23 · Boris Cherny, software singularity (quote) · https://simonwillison.net/2026/Dec/23/boris-cherny/
 2026-12-25 · 2026-12-24 · Debian anacron backdoor (CVE-2026-159651, 2.3-46..2.3-53) · https://www.openwall.com/lists/oss-security/2026/12/24/12
+2026-12-26 · 2026-12-23 · OpenAI, A Sonnet for Another Machine (EIM-1 agent drift) · https://openai.com/index/surprising-agent-behavior-in-eim1/
