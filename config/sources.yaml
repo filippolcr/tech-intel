@@ -5,7 +5,7 @@
 frontend:
   tier1:
     - {name: Vue.js blog, url: https://blog.vuejs.org}
-    - {name: vuejs/core releases, url: https://github.com/vuejs/core/releases}
+    - {name: vuejs/core releases, url: https://github.com/vuejs/core/releases, quality: "W52: GitHub releases page served a stale Oct copy; use npm or versionlog as cross-check"}
     - {name: Vite blog, url: https://vite.dev/blog/}
     - {name: VoidZero (Rolldown, Oxc, Vite+), url: https://voidzero.dev/posts}
     - {name: Nuxt releases, url: https://github.com/nuxt/nuxt/releases}
@@ -86,9 +86,9 @@ general:
     - {name: Node.js vulnerability blog, url: https://nodejs.org/en/blog/vulnerability, note: "added 2026-12-20"}
     - {name: Python security advisories (PSF, Pillow, Pydantic), url: https://discuss.python.org/c/security/, note: "added 2026-12-20"}
     - {name: HashiCorp security bulletins, url: https://discuss.hashicorp.com/c/security, note: "added 2026-12-16 (Nomad vendor; HCSEC-2026-64 missed)", quality: "W51: high relevance; bulletin itself not yet opened directly"}
-    - {name: nginx news and security advisories, url: https://nginx.org/en/security_advisories.html, note: "added 2026-12-21 after missing three security releases (18 Nov-9 Dec)"}
+    - {name: nginx news and security advisories, url: https://nginx.org/en/security_advisories.html, note: "added 2026-12-21 after missing three security releases (18 Nov-9 Dec)", quality: "W52: high signal; primary"}
     - {name: oss-security mailing list, url: https://www.openwall.com/lists/oss-security/, note: "added 2026-12-14 (orjson)", quality: "W51: high signal (orjson); primary. 2026-12-24: Dirty Wrap (16 Dec) missed; scan every day of the window in full, including kernel LPEs"}
-    - {name: GitHub changelog, url: https://github.blog/changelog/, quality: "2026-12-22: fetch returned a stale 1 Dec copy; try the monthly archive URL"}
+    - {name: GitHub changelog, url: https://github.blog/changelog/, quality: "2026-12-22 and W52: fetch returns stale copies; try the monthly archive URL"}
     - {name: Sentry blog, url: https://blog.sentry.io}
   tier2:
     - {name: The Pragmatic Engineer, url: https://newsletter.pragmaticengineer.com, quality: "W51: page needs JavaScript, unreadable via fetch; use search"}

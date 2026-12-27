@@ -1,6 +1,6 @@
 # Personal Technology Radar
 
-Edition 1 · 2026-12-13 · 25 entries (updated 2026-12-20). All entries: first discovered 2026-12-13, last evaluated 2026-12-13, previous ring "new".
+Edition 1 · 2026-12-13 · 27 entries (updated 2026-12-27). All entries: first discovered 2026-12-13, last evaluated 2026-12-13, previous ring "new".
 Rings: **Adopt** proven value in the right production context · **Trial** worth a controlled pilot · **Assess** investigate, evidence still thin · **Hold** avoid for new work or unsuitable now.
 
 ## Adopt
@@ -10,7 +10,7 @@ Rings: **Adopt** proven value in the right production context · **Trial** worth
 | Vite 8 with Rolldown | Frontend build | Stable since Mar 2026; 8.4 on 2026-11-26 | Realistic exit path from Webpack for Vue apps; Rolldown 1.0 is semver-stable | Default for new Vue work; plan Webpack migration per app | State of JS 2026: Vite most used, Rolldown top satisfaction; [Rolldown 1.0](https://voidzero.dev/posts/announcing-rolldown-1-0), [Vite 8.4](https://vite.dev/blog/announcing-vite8-4) | [vite-rolldown](technologies/vite-rolldown.md) |
 | Playwright 1.66 | Frontend testing | Mature | In the stack; rule-based retries, per-project web servers | Upgrade; check `waitForFunction()` and cookie-path breaking changes | [Release notes](https://playwright.dev/docs/release-notes) | — |
 | MCP, spec 2026-07-28 | Agentic | Stable spec, 4 official SDKs (Rust beta) | Standard way to expose Sentry, GitHub, docs to agents | Build new servers on the stateless spec | [Changelog](https://modelcontextprotocol.io/specification/latest/changelog) | [mcp](technologies/mcp.md) |
-| Agent sandboxing | Agentic | Adopt in Thoughtworks Radar Vol. 35 | Precondition for agents running commands on team repos | Require sandboxed execution for team agent workflows | [Radar Vol. 35](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf) | — |
+| Agent sandboxing | Agentic | Adopt in Thoughtworks Radar Vol. 35 | Precondition for agents running commands on team repos | Require sandboxed execution for team agent workflows; use microVMs or gVisor, not plain containers, for untrusted code (Dirty Wrap, 2026-12-27) | [Radar Vol. 35](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf) | — |
 | Progressive context disclosure (agent skills) | Agentic | Adopt in Radar Vol. 35 | Keeps agent context small; maps to team conventions | Package conventions as on-demand skills, not one giant instruction file | Radar Vol. 35 | — |
 | Mutation testing | Testing | Adopt in Radar Vol. 35 | Measures whether AI-written tests catch bugs | Run on one critical module | Radar Vol. 35 | — |
 | Authorization in the data-access layer (not edge or middleware) | Architecture / security | Established practice; restated by Next.js Dec 2026 security release | Nginx/Cloudflare rules in front of Django are not an auth boundary; parsing mismatches become bypasses | Keep authorization in DRF permissions / a data-access layer; edge rules only for coarse filtering. Added 2026-12-20 | [Next.js Dec 2026 security release](https://nextjs.org/blog/december-2026-security-release) | — |
@@ -38,6 +38,8 @@ Rings: **Adopt** proven value in the right production context · **Trial** worth
 | Vite+ | Frontend toolchain | Beta (Aug 2026, per InfoQ; not verified in depth) | Unified lint/test/build could simplify setup | Watch for 1.0 | [InfoQ](https://infoq.com/news/2026/08/vite-plus-beta) | — |
 | Agent Client Protocol (ACP) | Agentic | Assess in Radar Vol. 35 | Decouples editors from agents, reduces lock-in | Monitor adoption | Radar Vol. 35 | — |
 | Decision models for agent control flow (Gemini Decision 2, Clef 2, Gavel-1, Nemotron 3.5 Decision) | AI / agentic | Multiple vendor releases 10–16 Dec 2026; claims unverified | Cheap, fast routing, guardrails and pass/fail gates for AI features | Add a decision-model judge to experiment #6 | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/), [Gavel-1](https://grafana.com/blog/introducing-gavel-1/) | — |
+| Decision logs for agent work | Agentic | Practice; first production data Dec 2026 | Agents disclose about half their decisions (OpenAI); reviewers miss them | Add a "Decisions made" section to agent PR templates; review against the diff. Added 2026-12-27 | [OpenAI oversight study](https://openai.com/index/human-oversight-of-ai-research), [FIDA-Bench](https://arxiv.org/abs/2612.21511) | — |
+| Layered rate limiting and load shedding | Architecture | Practice; Cloudflare global rate limiting early access (21 Dec) | Edge global limits for abuse plus origin priority shedding fits Cloudflare + Nginx + Django | Pilot global rate limiting on one login/search endpoint; design request priority tiers. Added 2026-12-27 | [Cloudflare](https://blog.cloudflare.com/global-rate-limiting/), [Discord](https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong) | — |
 
 ## Hold
 
@@ -60,3 +62,6 @@ TypeScript 7 · WebMCP · Nuxt 5 · spec-driven development · LLM evals · agen
 | 2026-12-17 | Decision models for agent control flow | — (new) | Assess | Four vendor releases in a week; becoming a standard agent-architecture component | Briefing 2026-12-17 |
 | 2026-12-20 | Temporal API | — (new) | Trial | Shipped in all major browsers (Safari 27.3) | Weekly 2026-W51 |
 | 2026-12-20 | Authorization in the data-access layer | — (new) | Adopt | Established practice, restated by Next.js reclassifying middleware bypasses | Weekly 2026-W51 |
+| 2026-12-27 | Decision logs for agent work | — (new) | Assess | Production evidence that agents under-disclose decisions | Weekly 2026-W52 |
+| 2026-12-27 | Layered rate limiting and load shedding | — (new) | Assess | Cloudflare global rate limiting plus Discord pattern | Weekly 2026-W52 |
+| 2026-12-27 | Agent sandboxing | Adopt | Adopt (annotated) | Dirty Wrap: containers are not a boundary against kernel bugs | Weekly 2026-W52 |
