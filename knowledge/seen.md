@@ -68,3 +68,5 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-26 · 2026-12-23 · OpenAI, A Sonnet for Another Machine (EIM-1 agent drift) · https://openai.com/index/surprising-agent-behavior-in-eim1/
 2026-12-27 · 2026-12-25 · Ubuntu USN-9926-1 anacron fix (only 26.10 affected) · https://www.openwall.com/lists/oss-security/2026/12/26/4
 2026-12-27 · 2026-12-26 · Sholto Douglas on Opus 5.6 over-caution · https://simonwillison.net/2026/Dec/26/sholto-douglas/
+2026-12-28 · 2026-12-27 · Armin Ronacher, Endings and Beginnings · https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/
+2026-12-28 · 2026-12-27 · Simon Willison on technical debt and agents · https://simonwillison.net/2026/Dec/27/hn-51072289/
