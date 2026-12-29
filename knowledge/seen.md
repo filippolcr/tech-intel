@@ -70,3 +70,5 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-27 · 2026-12-26 · Sholto Douglas on Opus 5.6 over-caution · https://simonwillison.net/2026/Dec/26/sholto-douglas/
 2026-12-28 · 2026-12-27 · Armin Ronacher, Endings and Beginnings · https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/
 2026-12-28 · 2026-12-27 · Simon Willison on technical debt and agents · https://simonwillison.net/2026/Dec/27/hn-51072289/
+2026-12-29 · 2026-12-28 · OpenSSH 10.7 (security fixes, breaking changes) · https://www.openwall.com/lists/oss-security/2026/12/28/5
+2026-12-29 · 2026-12-28 · rsync 3.5.3 / 3.2.9 daemon auth fixes · https://www.openwall.com/lists/oss-security/2026/12/28/23
