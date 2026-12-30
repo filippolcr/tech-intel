@@ -72,3 +72,6 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-28 · 2026-12-27 · Simon Willison on technical debt and agents · https://simonwillison.net/2026/Dec/27/hn-51072289/
 2026-12-29 · 2026-12-28 · OpenSSH 10.7 (security fixes, breaking changes) · https://www.openwall.com/lists/oss-security/2026/12/28/5
 2026-12-29 · 2026-12-28 · rsync 3.5.3 / 3.2.9 daemon auth fixes · https://www.openwall.com/lists/oss-security/2026/12/28/23
+2026-12-30 · 2026-12-29 · ConfusedTCP Linux remote kernel memory corruption (CVE-2026-157840) · https://www.openwall.com/lists/oss-security/2026/12/29/9
+2026-12-30 · 2026-12-29 · OpenSSL 4 low-severity fixes · https://www.openwall.com/lists/oss-security/2026/12/29/10
+2026-12-30 · 2026-12-30 · musl libc privilege escalation (if_nameindex/getifaddrs) · https://www.openwall.com/lists/oss-security/2026/12/30/3
