@@ -75,3 +75,5 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-30 · 2026-12-29 · ConfusedTCP Linux remote kernel memory corruption (CVE-2026-157840) · https://www.openwall.com/lists/oss-security/2026/12/29/9
 2026-12-30 · 2026-12-29 · OpenSSL 4 low-severity fixes · https://www.openwall.com/lists/oss-security/2026/12/29/10
 2026-12-30 · 2026-12-30 · musl libc privilege escalation (if_nameindex/getifaddrs) · https://www.openwall.com/lists/oss-security/2026/12/30/3
+2026-12-31 · 2026-12-29 · Google Gemini testing-environment exfiltration · https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+2026-12-31 · 2026-12-30 · ConfusedTCP follow-up (Solar Designer: Red Hat preconditions, iptables chain) · https://www.openwall.com/lists/oss-security/2026/12/30/5
