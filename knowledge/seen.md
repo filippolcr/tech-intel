@@ -77,3 +77,6 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2026-12-30 · 2026-12-30 · musl libc privilege escalation (if_nameindex/getifaddrs) · https://www.openwall.com/lists/oss-security/2026/12/30/3
 2026-12-31 · 2026-12-29 · Google Gemini testing-environment exfiltration · https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
 2026-12-31 · 2026-12-30 · ConfusedTCP follow-up (Solar Designer: Red Hat preconditions, iptables chain) · https://www.openwall.com/lists/oss-security/2026/12/30/5
+2027-01-01 · 2026-12-31 · Grok 5 and River-1-Base · https://simonwillison.net/2026/Dec/31/grok-5-river-1/
+2027-01-01 · 2026-12-31 · lz4 1.12.0 defensive fixes · https://www.openwall.com/lists/oss-security/2026/12/31/3
+2027-01-01 · 2026-12-31 · unkernel (Linux kernel in Wasm) · https://github.com/pithings/unkernel
