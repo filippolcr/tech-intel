@@ -80,3 +80,5 @@ Do not re-report unless there is a meaningful update; then note "update:" and wh
 2027-01-01 · 2026-12-31 · Grok 5 and River-1-Base · https://simonwillison.net/2026/Dec/31/grok-5-river-1/
 2027-01-01 · 2026-12-31 · lz4 1.12.0 defensive fixes · https://www.openwall.com/lists/oss-security/2026/12/31/3
 2027-01-01 · 2026-12-31 · unkernel (Linux kernel in Wasm) · https://github.com/pithings/unkernel
+2027-01-02 · 2027-01-01 · Northstar LLM-written browser and distro social engineering (discussion) · https://www.openwall.com/lists/oss-security/2027/01/01/1
+2027-01-02 · 2027-01-01 · CPython CVE-2026-159501 asyncio start_tls (details unread) · https://www.openwall.com/lists/oss-security/2027/01/01/3
